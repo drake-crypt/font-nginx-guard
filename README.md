@@ -1,0 +1,1 @@
+Scans git diff on stdin for modified font subset configs, validates nginx before reload, and prints summary counts while exiting cleanly on SIGPIPE.
