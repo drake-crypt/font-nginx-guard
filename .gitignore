@@ -1,0 +1,8 @@
+# font-nginx-guard (drake-crypt) local ignores
+*.swo
+tmp/
+.pytest_cache/
+.vscode/
+coverage/
+*.log
+.DS_Store
